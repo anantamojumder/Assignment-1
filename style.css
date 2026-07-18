@@ -19,8 +19,8 @@ ul li a {
   max-width: 1200px;
   align-items: center;
 }
-.bg-color{
-    background-color: #FFFFFF;
+.bg-color {
+  background-color: #ffffff;
 }
 .common-btn {
   background-color: blue;
@@ -31,4 +31,54 @@ ul li a {
   font-weight: bold;
   color: white;
   cursor: pointer;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 0px;
+  margin: auto;
+  max-width: 1200px;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  max-width: 1200px;
+}
+
+.overlay {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 1200px;
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-family: Arial, sans-serif;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 40px;
 }
