@@ -1,0 +1,34 @@
+I am a full-stack developer.
+
+
+Create a modern and professional Hero Section for my portfolio website using only HTML5 and CSS3.
+
+Requirements:
+- Dark theme (#081b29)
+- Glassmorphism card
+- Responsive design
+- Left side:
+  - Greeting
+  - Name
+  - Profession
+  - Short description
+  - Two buttons (Hire Me & Download CV)
+  - Skills badges (HTML, CSS, JavaScript)
+
+- Right side:
+  - Circular profile image
+  - Glowing border
+  - Shadow effect
+  
+- Use Flexbox
+- Smooth hover animations
+- Rounded corners
+- Beautiful spacing and typography
+- Google Font: Poppins
+- Font Awesome icons
+- No Bootstrap
+- No Tailwind
+- No JavaScript
+- Write clean and well-organized code.
+- Generate complete index.html and style.css.
+- Do not skip any code
